@@ -54,6 +54,8 @@ func main() {
 
 		if again == "n" {
 			fmt.Println("Bye!")
+			fmt.Println()
+
 			break
 		}
 
