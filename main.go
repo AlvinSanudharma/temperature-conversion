@@ -53,7 +53,7 @@ func main() {
 		fmt.Println()
 
 		if again == "n" {
-			fmt.Println("Bye!")
+			fmt.Println("Terima kasih telah menggunakan aplikasi konversi suhu.")
 			fmt.Println()
 
 			break
