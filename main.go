@@ -1,29 +1,15 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+
+	"github.com/AlvinSanudharma/temperature-conversion/temperature"
+)
 
 func PrintApplicationHeader() {
 	fmt.Println("======================")
 	fmt.Println("APLIKASI KONVERSI SUHU")
 	fmt.Println("======================")
-}
-
-func CelsiusToFahrenheit(celsius float64) float64 {
-	var fahreinheit float64 = (celsius * 9 / 5) + 32
-
-	return fahreinheit
-}
-
-func CelsiusToReamur(celsius float64) float64 {
-	var reamur float64 = celsius * 4 / 5
-
-	return reamur
-}
-
-func CelsiusToKelvin(celsius float64) float64 {
-	var kelvin float64 = celsius + 273.15
-
-	return kelvin
 }
 
 func main() {
@@ -49,21 +35,21 @@ func main() {
 
 		switch choice {
 		case 1:
-			var fahreinheit float64 = CelsiusToFahrenheit(celsius)
+			var fahreinheit float64 = temperature.CelsiusToFahrenheit(celsius)
 
 			fmt.Println()
 			fmt.Println("Suhu dalam Fahrenheit : ", fahreinheit)
 			fmt.Println()
 
 		case 2:
-			var reamur float64 = CelsiusToReamur(celsius)
+			var reamur float64 = temperature.CelsiusToReamur(celsius)
 
 			fmt.Println()
 			fmt.Println("Suhu dalam Reamur : ", reamur)
 			fmt.Println()
 
 		case 3:
-			var kelvin float64 = CelsiusToKelvin(celsius)
+			var kelvin float64 = temperature.CelsiusToKelvin(celsius)
 
 			fmt.Println()
 			fmt.Println("Suhu dalam Kelvin : ", kelvin)
